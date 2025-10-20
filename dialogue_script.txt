@@ -1,0 +1,14 @@
+ALICE: Hey Bob, did you finish reading the book I recommended?
+BOB: Almost, Alice. I got caught up in the last chapter; it was thrilling!
+ALICE: I know, right? The plot twist was completely unexpected.
+CAROL: What are you two talking about? I just joined.
+ALICE: We are discussing the novel we read for the book club.
+BOB: Carol, you should catch up; it’s worth it.
+CAROL: I will, maybe tonight. Sounds exciting!
+ALICE: We can have a mini discussion tomorrow.
+BOB: Perfect! Let's share our thoughts then.
+CAROL: Looking forward to it.
+DAVID: Mind if I join your discussion? I just finished the book myself.
+ALICE: Of course, David! Your perspective will be interesting.
+BOB: Agreed. Everyone’s insights are valuable.
+CAROL: This will be fun!

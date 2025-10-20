@@ -1,0 +1,26 @@
+Project: Dialogue Analyzer (Speaker Statistics)
+
+Goal: Extract and analyze lines spoken by different characters from a dialogue-based text file.
+
+Concepts Used:
+String splitting, file handling, conditionals, dictionaries.
+
+Task:
+
+Read a .txt file containing lines like:
+ALICE: I can’t believe it’s already morning.
+BOB: Me neither. Time flies so fast.
+ALICE: We should get going soon.
+
+Extract speaker names and count:
+
+Number of lines per speaker.
+
+Total words spoken per speaker.
+
+Output a simple summary.
+
+Speaker Summary:
+ALICE — 2 lines, 14 words
+BOB — 1 line, 6 words
+Most talkative: ALICE
